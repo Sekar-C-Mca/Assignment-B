@@ -1,0 +1,43 @@
+# Environment
+.env
+.env.local
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project-specific
+data/transcripts/*.json
+data/chunks.json
+data/qa_template.json
+data/methodology.md
+*.log
+
+# Optional outputs (keep golden_dataset.* in git)
+# but ignore auto-generated intermediate files

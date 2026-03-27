@@ -1,0 +1,92 @@
+[
+  {
+    "id": "q001",
+    "question": "What exactly is a neuron in the context of a neural network, and what kind of value does it hold?",
+    "answer": "In a neural network, a neuron is simply a thing that holds a number — specifically, a number between 0 and 1, and nothing more than that. For example, in a network designed to recognize handwritten digits, the input layer contains 784 neurons, each holding a grayscale value corresponding to one pixel in a 28×28 image. These numbers, called activations, represent how strongly a given neuron is 'lit up' in response to the input.",
+    "source": {
+      "video_title": "But what is a Neural Network?",
+      "channel": "3Blue1Brown",
+      "timestamp": "02:52 – 03:51",
+      "video_id": "aircAruvnKk"
+    },
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "wrong_retrieval_signal": "A RAG system might retrieve the chunk about weights and biases [11:42–12:41] because both discuss network components, but that chunk focuses on parameters rather than the definition of a neuron itself.",
+    "quality_flag": null
+  },
+  {
+    "id": "q002",
+    "question": "How many total trainable parameters does the neural network described in the 3Blue1Brown video have, and what are these parameters?",
+    "answer": "The neural network described has approximately 13,000 trainable parameters in the form of weights and biases. Each of the 784 input neurons connects to each of the 16 neurons in the first hidden layer, giving 784 × 16 = 12,544 weights plus 16 biases for that layer alone. These parameters are adjusted during training so the network can detect edges, patterns, and ultimately recognize digit classes.",
+    "source": {
+      "video_title": "But what is a Neural Network?",
+      "channel": "3Blue1Brown",
+      "timestamp": "11:42 – 12:41",
+      "video_id": "aircAruvnKk"
+    },
+    "question_type": "factual",
+    "difficulty": "medium",
+    "wrong_retrieval_signal": "A retriever might pull the chunk about the sigmoid/ReLU activation function [17:30–18:25] since both involve network internals, but that chunk does not contain information about the total parameter count.",
+    "quality_flag": null
+  },
+  {
+    "id": "q003",
+    "question": "What does GPT stand for, and what does each word in the acronym mean in the context of large language models?",
+    "answer": "GPT stands for Generative Pretrained Transformer. 'Generative' means the model generates new text. 'Pretrained' refers to a process in which the model learns from a massive amount of data before being fine-tuned for specific tasks — the prefix implies there is room for further tuning. 'Transformer' refers to the underlying architecture that powers the model, which is also the basis for many other AI tools like DALL-E and Midjourney.",
+    "source": {
+      "video_title": "Transformers, explained: the tech behind LLMs",
+      "channel": "3Blue1Brown",
+      "timestamp": "00:00 – 00:56",
+      "video_id": "wjZofJX0v4M"
+    },
+    "question_type": "factual",
+    "difficulty": "easy",
+    "wrong_retrieval_signal": "A retriever might pull a chunk from the neural network video [00:00–00:56] since both are introductory segments from the same channel, but that chunk describes pixel-based input images, not LLM terminology.",
+    "quality_flag": null
+  },
+  {
+    "id": "q004",
+    "question": "What is machine learning, and how is it defined in the CodeWithHarry video on ML and Deep Learning?",
+    "answer": "According to the CodeWithHarry video, machine learning is the process of training an algorithm on data. The analogy given is a weather prediction model: you provide historical data such as precipitation, humidity, and temperature, and the algorithm learns to predict whether it will rain on a new day given those inputs. The model's output is a prediction, not a guarantee, but it becomes increasingly accurate as it trains on more data.",
+    "source": {
+      "video_title": "All About ML & Deep Learning",
+      "channel": "CodeWithHarry",
+      "timestamp": "01:53 – 02:51",
+      "video_id": "C6YtPJxNULA"
+    },
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "wrong_retrieval_signal": "A retriever might retrieve the CampusX Hindi video chunk about ML vs DL [00:57–01:56] since both discuss definitions of machine learning, but that chunk covers the ML/DL distinction rather than defining ML with a concrete example.",
+    "quality_flag": null
+  },
+  {
+    "id": "q005",
+    "question": "How does the concept of 'layers of abstraction' appear in both the 3Blue1Brown neural network video and the transformer video, and what different examples are used in each?",
+    "answer": "Both videos use layers of abstraction to explain how complex tasks decompose into simpler sub-tasks. In the neural network video (3Blue1Brown), the example is digit recognition: the first hidden layer detects edges, the second combines edges into loops and lines, and the final layer recognizes full digit shapes like 8 or 9. In the Transformers video (3Blue1Brown), the same principle applies to language: data flows through transformer layers where early layers process token embeddings and later layers build higher-level contextual meaning. The key difference is that in vision tasks the layers learn spatial patterns, while in language tasks they learn sequential and semantic relationships.",
+    "source": {
+      "video_title": "But what is a Neural Network?",
+      "channel": "3Blue1Brown",
+      "timestamp": "06:48 – 07:47",
+      "video_id": "aircAruvnKk"
+    },
+    "question_type": "comparative",
+    "difficulty": "hard",
+    "wrong_retrieval_signal": "A naive retriever might fetch only the transformer chunk about high-level data flow [02:55–03:54] and miss the neural network video entirely, failing to answer the cross-video comparative dimension of the question.",
+    "quality_flag": null
+  },
+  {
+    "id": "q006",
+    "question": "According to the CampusX 'What is Deep Learning?' video, where does the word 'deep' in deep learning actually come from?",
+    "answer": "According to the CampusX video, the word 'deep' in deep learning comes from the number of hidden layers in a neural network. In a neural network, you have an input layer, an output layer, and hidden layers in between. You can add as many hidden layers as you want. When you have a large number of hidden layers, the network becomes 'deep' — and that is precisely why the entire field is called deep learning. The depth refers to the depth of the network, not to the depth of the concepts being learned.",
+    "source": {
+      "video_title": "What is Deep Learning?",
+      "channel": "CampusX",
+      "timestamp": "06:59 – 07:16",
+      "video_id": "fHF22Wxuyw4"
+    },
+    "question_type": "factual",
+    "difficulty": "easy",
+    "wrong_retrieval_signal": "A retriever might pull the chunk from the CodeWithHarry video [01:53–02:51] because both deal with foundational ML/DL definitions, but that chunk defines machine learning using a weather analogy and says nothing about what makes a network 'deep'.",
+    "quality_flag": null
+  }
+]
